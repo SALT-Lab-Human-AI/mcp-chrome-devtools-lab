@@ -128,7 +128,7 @@ Save and restart Gemini CLI.
 You need to add MCP config to VScode Co-pilot settings. 
 
 ### Follow the instruction to open mcp settings in VScode Co-pilot:
-```Ctrl+Shift+P -> enter "chat.mcp.access" -> MCP: add server -> enter "npx chrome-devtools-mcp@latest" -> global```
+```Ctrl+Shift+P -> enter "chat.mcp.access" -> MCP: add server -> enter "npx chrome-devtools-mcp@latest" -> workspace```
 
 **You also need to enable this MCP in the chat panel tool list.**
 
@@ -139,6 +139,11 @@ You need to add MCP config to VScode Co-pilot settings.
 * **Target:** web.dev (production website)
 
 #### If it launches Chrome and returns performance data, you're ready!
+
+#### Common issues:
+- If you see errors like: "2025-10-22 13:10:04.291 [warning] [server stderr] ERROR: `chrome-devtools-mcp` does not support Node v20.9.0. Please upgrade to Node 20.19.0 LTS or a newer LTS." You need to update your node version. To do that follow: https://stackoverflow.com/questions/8191459/how-do-i-update-node-js
+
+
 
 
 **AI Agent Actions:**
